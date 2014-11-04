@@ -1,5 +1,3 @@
-# Keywords
-
 A few keywords are availiable now :
 
 The following keywords will create an identifier for the html element.  
