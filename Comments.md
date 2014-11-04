@@ -1,7 +1,3 @@
-# Comments
-
-***
-
 In order to work docMaker search for a block of comments corresponding to the following syntax:  
 
 The block of comments start with a "##" line and ends with a "#" line.  
