@@ -11,7 +11,10 @@ It will be placed in a "index" div at the beginning of the documentation.
 These aren't indexed.  
 
 * @param **parametername** _parameter description._
-* @note _Some Text, Notes or Remarks_ 
+* @note _Some Text, Notes or Remarks_
+
+The following keyword can be used to create a link to a previously indexed function/file. 
+* @see **functionname** 
   
 You can also create yours (but it wont be auto-indexed)
 
